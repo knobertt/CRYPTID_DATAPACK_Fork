@@ -3,5 +3,5 @@
   "description": {
     "translate": "trim_pattern.cryptid.runicprotection"
   },
-  "template_item": "minecraft:repeating_command_block"
+  "template_item": "minecraft:chain_command_block"
 }

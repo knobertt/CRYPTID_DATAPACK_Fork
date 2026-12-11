@@ -1,7 +1,7 @@
-execute if score @s cryptid.range matches 80..110 positioned ~-.99 ~-.99 ~-.99 as @e[tag=!shootingun, type=!item, type=!firework_rocket,type=!armor_stand] positioned ~.99 ~.99 ~.99 as @s[dx=0] run function cryptid:action/shotgun/getshot
-execute if score @s cryptid.range matches 30..80 as @e[distance=0.1..2.9, limit=3, sort=random,tag=!shootingun, type=!item, type=!firework_rocket,type=!armor_stand] run function cryptid:action/shotgun/getshot
-execute if score @s cryptid.range matches ..29 as @e[distance=0.1..2.9, limit=3, sort=random, type=!item, type=!firework_rocket,type=!armor_stand] run function cryptid:action/shotgun/getshot
-execute if score @s cryptid.range matches ..29 if entity @e[distance=0.1..2.9, limit=3, sort=random,type=!item, type=!firework_rocket,type=!armor_stand] run scoreboard players set @s cryptid.range 0
+execute if score @s cryptid.range matches 80..110 positioned ~-.99 ~-.99 ~-.99 as @e[tag=!shootingun, type=!#cryptid:shotgunimmune] positioned ~.99 ~.99 ~.99 as @s[dx=0] run tag @s add cryptid.hitbygun
+execute if score @s cryptid.range matches 30..80 as @e[distance=0.01..2, limit=3, sort=random,tag=!shootingun, type=!#cryptid:shotgunimmune] run tag @s add cryptid.hitbygun
+execute if score @s cryptid.range matches ..29 as @e[distance=0.01..3, limit=3, sort=random, type=!#cryptid:shotgunimmune] run tag @s add cryptid.hitbygun
+execute if score @s cryptid.range matches ..29 if entity @e[distance=0.01..3, limit=3, sort=random,type=!#cryptid:shotgunimmune] run scoreboard players set @s cryptid.range 0
 
 
 
@@ -30,4 +30,5 @@ scoreboard players remove @s cryptid.range 1
 
 execute if score @s cryptid.range matches 1.. if block ~ ~ ~ #cryptid:nonsolid positioned ^ ^ ^0.6 run return run function cryptid:tick/shotraycast
 
+execute as @e[tag=cryptid.hitbygun,type=!#cryptid:shotgunimmune] at @s run function cryptid:action/shotgun/getshot
 tag @s remove shootingun

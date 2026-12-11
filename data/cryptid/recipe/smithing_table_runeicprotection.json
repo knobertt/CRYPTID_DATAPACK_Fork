@@ -7,6 +7,6 @@
     "tag": "minecraft:trimmable_armor"
   },
   "template": {
-    "item": "repeating_command_block"
+    "item": "chain_command_block"
   }
 }
