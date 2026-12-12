@@ -1,6 +1,6 @@
 execute at @a if score @s cryptid.player.id = @p cryptid.player.id run tag @p add cryptid.athameprojowner
 
-scoreboard players set @a[tag=cryptid.athameprojowner] cryptid.athame.cooldown 2
+execute if entity @s[tag=!cryptid.athameproj.nuked] run scoreboard players set @a[tag=cryptid.athameprojowner] cryptid.athame.cooldown 2
 tp @s ~ ~ ~ facing entity @p[tag=cryptid.athameprojowner] feet
 function cryptid:rituals/athame/rayinit
 

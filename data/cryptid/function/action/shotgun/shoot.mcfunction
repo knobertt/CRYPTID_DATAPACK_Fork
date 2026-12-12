@@ -9,15 +9,16 @@ execute as @s[tag=!boss.fight.1] anchored eyes run damage @s 6 cryptid:bleedout 
 
 
 tag @s add shootingun
-execute anchored eyes run scoreboard players set @s cryptid.range 70
+execute anchored eyes run scoreboard players set @s cryptid.maxrange 70
+execute anchored eyes run scoreboard players set @s cryptid.hitcount 0
 execute anchored eyes positioned ^ ^ ^0.2 run function cryptid:tick/shotraycast
 
 
 
 ##particles
-execute anchored eyes run particle minecraft:campfire_signal_smoke ^0.01 ^ ^1 ^ ^ ^1000000 0.000005 0
-execute anchored eyes run particle minecraft:campfire_signal_smoke ^ ^ ^0.095 ^ ^ ^1000000 0.000005 0
-execute anchored eyes run particle minecraft:campfire_signal_smoke ^ ^-0.01 ^0.015 ^ ^ ^1000000 0.000005 0
+execute anchored eyes run particle minecraft:campfire_cosy_smoke ^0.01 ^ ^1 ^ ^ ^1000000 0.000005 0
+execute anchored eyes run particle minecraft:campfire_cosy_smoke ^ ^ ^0.095 ^ ^ ^1000000 0.000005 0
+execute anchored eyes run particle minecraft:campfire_cosy_smoke ^ ^-0.01 ^0.015 ^ ^ ^1000000 0.000005 0
 
 execute anchored eyes run particle minecraft:smoke ^ ^ ^0.3 0.2 0.2 0.2 0.01 50
 execute anchored eyes run particle minecraft:flash ^ ^ ^3.3 0.2 0.2 0.2 0.01 30

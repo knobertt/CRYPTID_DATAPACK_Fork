@@ -223,6 +223,9 @@ scoreboard objectives add cryptid.bonusharmcooldown dummy
 
 scoreboard objectives add cryptid.player.eventscore dummy
 scoreboard objectives add cryptid.range dummy
+scoreboard objectives add cryptid.hitcount dummy
+scoreboard objectives add cryptid.maxrange dummy
+
 
 ## debug
 scoreboard objectives add debug.scoreboard dummy

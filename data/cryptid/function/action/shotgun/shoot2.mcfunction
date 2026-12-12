@@ -11,7 +11,8 @@ execute as @p[tag=!boss.fight.1] anchored eyes run damage @s 4 cryptid:bleedout 
 
 
 tag @s add shootingun
-execute at @s anchored eyes run scoreboard players set @s cryptid.range 90
+execute at @s anchored eyes run scoreboard players set @s cryptid.maxrange 90
+execute anchored eyes run scoreboard players set @s cryptid.hitcount 0
 execute at @s anchored eyes positioned ^ ^ ^0.2 run function cryptid:tick/shotraycast
 
 

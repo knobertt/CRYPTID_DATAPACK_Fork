@@ -56,3 +56,4 @@ execute if score @s cryptid.random matches 18..19 run tellraw @s [{"translate":"
 execute if score @s cryptid.random matches 20..21 run tellraw @s [{"translate":"chat.cryptid.hint.20","color":"dark_red","bold":false}]
 execute if score @s cryptid.random matches 23 run tellraw @s [{"translate":"chat.cryptid.hint.23","color":"dark_red","bold":false}]
 execute if score @s cryptid.random matches 24 run tellraw @s [{"translate":"chat.cryptid.hint.24","color":"dark_red","bold":false}]
+execute if score @s cryptid.random matches 25 run tellraw @s [{"translate":"chat.cryptid.hint.25","color":"dark_red","bold":false}]
