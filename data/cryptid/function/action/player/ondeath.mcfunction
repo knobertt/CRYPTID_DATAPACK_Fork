@@ -17,14 +17,8 @@ execute unless entity @a[distance=0.1..70] run kill @e[tag=cryptid, sort=nearest
 scoreboard players set @s cryptid.player.harmony 0
 
 
-##kill all lost souls prior to spawning a new one
-kill @e[type=minecraft:vindicator, tag=cryptid.digger]
-
-summon vindicator ~ ~ ~ {CustomName:'[{"translate":"cryptid.entity.lost_soul","color":"red"}]', Tags:["cryptid", "cryptid.digger"], Silent:1b, ArmorItems:[{},{},{},{id:potion,components:{"minecraft:custom_model_data":1303},count:1}],ArmorDropChances:[0f,0f,0f,0f],attributes:[{id:"generic.knockback_resistance",base:0.7f},{id:"generic.follow_range",base:50f}]}
-scoreboard players set @e[tag=cryptid.digger,type=vindicator] cryptid.mob.class 2
-
-execute as @e[type=vindicator, tag=cryptid.digger, tag=!cryptid.markerapplied] at @s run function cryptid:action/general/spawntickmarker {"name":"tickdigger"}
-
+## Summon Lost soul
+execute if score .global cryptid.world.fury matches 150.. if score @s cryptid.player.harmony matches ..0 run function cryptid:action/spawnplayerlostsoul
 
 tellraw @a ["",{"color":"dark_red","bold":true,"selector":"@s"},{"translate":"chat.cryptid.lost_life","color":"dark_red","bold":true}]
 scoreboard players set @s cryptid.deaths 0

@@ -1,5 +1,6 @@
 team join nodeathmessage @s
 
+function cryptid:action/spawnplayerlostsoul
 
 execute store result score @s cryptid.player.random run random value 1..12
 

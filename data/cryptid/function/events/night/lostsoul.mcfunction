@@ -1,5 +1,4 @@
-kill @e[type=armor_stand, tag=cryptid.lostsoul]
-
+kill @e[type=armor_stand, tag=cryptid.lostsoul] 
 execute store result score @s cryptid.player.random run random value 1..7
 execute if score @s cryptid.player.random matches 1 run tellraw @s {"translate":"chat.cryptid.see_us","color":"red"}
 

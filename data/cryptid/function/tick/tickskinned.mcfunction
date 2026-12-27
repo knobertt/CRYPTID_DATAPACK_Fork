@@ -1,15 +1,14 @@
 
 
-
+##animation
 execute as @s at @s store result score @s cryptid.mob.movx run data get entity @s Motion[0] 100
 execute as @s at @s store result score @s cryptid.mob.movy run data get entity @s Motion[1] 100
 execute as @s at @s store result score @s cryptid.mob.movz run data get entity @s Motion[2] 100
 
-
-
 execute unless entity @s[scores={cryptid.mob.movx=0,cryptid.mob.movz=0}] run item replace entity @s armor.head with potion[minecraft:custom_model_data=1304]
 execute if entity @s[scores={cryptid.mob.movx=0,cryptid.mob.movz=0}] run item replace entity @s armor.head with potion[minecraft:custom_model_data=1305]
 
+##break boat and doors
 execute as @e[type=boat, distance=0..3] at @s run particle block{block_state:{Name:oak_door}} ~ ~1 ~ 0.1 0.1 0.1 0 100
 execute as @e[type=boat, distance=0..3] at @s run function cryptid:events/quietkill
 
@@ -18,14 +17,13 @@ execute as @e[type=minecart, distance=0..3] at @s run function cryptid:events/qu
 
 
 
-execute at @s[tag=!cryptid.sleepskinned] if score .skinnedtime cryptid.globalevent matches 1 run function cryptid:events/cryptid/digskinned
+execute at @s[tag=!cryptid.sleepskinned] if score .skinnedtime cryptid.globalevent matches 1 run function cryptid:action/skinned/digskinned
 
 
 
 execute at @s[tag=diggingskinned] run particle block{block_state:{Name:dirt}} ~ ~1 ~ 0.1 0.1 0.1 0 200
 execute at @s[tag=diggingskinned] run tp @s ~ ~-0.05 ~
 execute at @s[tag=diggingskinned] run setblock ~ ~ ~ air
-
 
 execute at @s[tag=diggingskinned] if score .heartbeat cryptid.globalevent matches 1 run spreadplayers ~ ~ 30 50 false @s
 execute at @s[tag=diggingskinned] if score .heartbeat cryptid.globalevent matches 1 run tag @s remove diggingskinned

@@ -29,8 +29,9 @@ execute if score @s[tag=left3] cryptid.timer matches -2 run data merge entity @s
 
 
 execute if score @s cryptid.timer matches -3 as @e[tag=!owner,distance=..2.25,type=!#cryptid:nonliving] at @s run function cryptid:action/axe/kb
-execute if score @s cryptid.timer matches -3 as @e[tag=cryptid.eldertree,distance=..2.25] run tag @s add hurt
 
+execute if score @s cryptid.timer matches -3 as @e[tag=cryptid.eldertree,distance=..2.25] run tag @s add hurt
+execute if score @s cryptid.timer matches -3 as @e[tag=cryptid.flower,distance=..2.25] at @s run function cryptid:action/general/explodedeath
 
 
 execute if score @s cryptid.timer matches ..-6 run tag @p[tag=owner] remove swinging

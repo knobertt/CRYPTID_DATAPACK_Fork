@@ -1,7 +1,7 @@
-summon minecraft:armor_stand ~ ~ ~ {CustomName:'[{"translate":"cryptid.entity.corpse_flower"}]', Silent:1, Invisible:1, Tags:["cryptid","cryptid.flower"]}
-item replace entity @e[type=armor_stand, sort=nearest, tag=cryptid.flower, limit=1] armor.head with potion[minecraft:custom_model_data=1312]
 
-execute as @e[type=armor_stand, tag=cryptid.flower, tag=!cryptid.markerapplied] at @s run function cryptid:action/general/spawntickmarker {"name":"tickflower"}
+summon minecraft:item_display ~ ~ ~ {CustomName:'[{"translate":"cryptid.entity.corpse_flower"}]', Silent:1b, Tags:["cryptid","cryptid.flower","cryptid.timer"],teleport_duration:0}
+
+execute as @e[type=item_display, tag=cryptid.flower, tag=!cryptid.markerapplied] at @s run function cryptid:action/general/spawntickmarker {"name":"tickflower"}
 
 
 

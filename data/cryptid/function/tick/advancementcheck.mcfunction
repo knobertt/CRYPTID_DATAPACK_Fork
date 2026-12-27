@@ -4,7 +4,7 @@ execute if entity @e[type=vindicator, tag=cryptid.skinned,distance=0..4] at @s r
 execute if entity @e[type=vindicator, tag=cryptid.watcher,distance=0..40] at @s run advancement grant @s only cryptid:mobs/watcher
 execute if entity @e[type=vindicator,tag=cryptid.dopple,distance=0..4] at @s run advancement grant @s only cryptid:mobs/dopple
 execute if entity @e[type=vindicator,tag=cryptid.swapper,distance=0..4] at @s run advancement grant @s only cryptid:mobs/swapper
-execute if entity @e[type=armor_stand, tag=cryptid.flower,distance=0..4] at @s run advancement grant @s only cryptid:blocks/tree
+execute if entity @e[type=item_display, tag=cryptid.flower,distance=0..4] at @s run advancement grant @s only cryptid:blocks/tree
 execute if entity @e[type=armor_stand, tag=cryptid.cloud,distance=0..40] at @s run advancement grant @s only cryptid:mobs/cloud
 execute if entity @e[type=vindicator, tag=cryptid.tank,distance=0..4] at @s run advancement grant @s only cryptid:mobs/tank
 execute if entity @e[type=villager, tag=cryptid.lessertotem,distance=0..4] at @s run advancement grant @s only cryptid:items/totem
