@@ -1,5 +1,5 @@
 
-summon minecraft:item_display ~ ~ ~ {CustomName:'[{"translate":"cryptid.entity.corpse_flower"}]', Silent:1b, Tags:["cryptid","cryptid.flower", "cryptid.flower2","cryptid.timer"],teleport_duration:0}
+summon minecraft:item_display ~ ~ ~ {CustomName:'[{"translate":"cryptid.entity.corpse_flower"}]', Silent:1b, Tags:["cryptid","cryptid.flower", "cryptid.flower2"],teleport_duration:0}
 
 
 execute as @e[type=item_display, tag=cryptid.flower, tag=!cryptid.markerapplied] at @s run function cryptid:action/general/spawntickmarker {"name":"tickflower"}

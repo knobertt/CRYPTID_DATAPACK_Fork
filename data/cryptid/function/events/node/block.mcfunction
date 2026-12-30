@@ -1,4 +1,4 @@
-execute store result score @s cryptid.random run random value 1..28
+execute store result score @s cryptid.random run random value 1..27
 
 
 execute if score @s cryptid.random matches 1 run summon minecraft:lightning_bolt
@@ -27,12 +27,11 @@ execute if score @s cryptid.random matches 7 run place feature minecraft:crimson
 execute if score @s cryptid.random matches 8 run setblock ~ ~-1 ~ barrel
 execute if score @s cryptid.random matches 9 run setblock ~ ~-1 ~ crimson_nylium
 execute if score @s cryptid.random matches 10 run setblock ~ ~-1 ~ glass
-execute if score @s cryptid.random matches 11 run setblock ~ ~-1 ~ cobblestone
+execute if score @s cryptid.random matches 11 run setblock ~ ~-1 ~ mossy_cobblestone
 execute if score @s cryptid.random matches 12 run setblock ~ ~-1 ~ stone_bricks
 execute if score @s cryptid.random matches 13 run setblock ~ ~-1 ~ crimson_stem
 execute if score @s cryptid.random matches 14 run setblock ~ ~-1 ~ furnace
-execute if score @s cryptid.random matches 10..24 run place feature cryptid:convertfleshsmall ~ ~ ~
 
 
-execute if score @s cryptid.random matches 17..21 run execute as @e[distance=1..20,sort=random,limit=2] at @s run function cryptid:action/spawntree
+execute if score @s cryptid.random matches 17..20 run execute as @e[distance=1..20,sort=random,limit=2] at @s run function cryptid:action/spawntree
 

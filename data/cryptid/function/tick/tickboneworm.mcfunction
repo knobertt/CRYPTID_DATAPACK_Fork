@@ -7,10 +7,6 @@ execute unless block ~ ~-1 ~ air run execute if score @s cryptid.player.random m
 execute unless block ~ ~-1 ~ air run execute if score @s cryptid.player.random matches 9 run function cryptid:events/general/spawnrelic
 execute unless block ~ ~-1 ~ air run execute if score @s cryptid.player.random matches 10..65 run function cryptid:action/spawnflower2
 
-#infest single mob
-execute if score @s cryptid.player.random matches 1..600 as @e[tag=cryptid.infested,tag=!cryptid.evilmob, tag=!cryptid.brainparasite, distance=2..20, sort=nearest, limit=5, type=#cryptid:infestable] run function cryptid:action/hostile/hostileinit
-execute if score @s cryptid.player.random matches 65..85 as @e[tag=!cryptid,tag=!cryptid.evilmob, tag=!cryptid.brainparasite, distance=2..5, sort=nearest, limit=5, type=#cryptid:infestable] run function cryptid:action/hostile/infestinit
-
 ##Absorb items on the ground
 execute unless entity @s[tag=cryptid.ignore.items] as @e[type=item,distance=0..4] run function cryptid:events/quietkill
 
