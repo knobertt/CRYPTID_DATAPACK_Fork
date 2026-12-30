@@ -27,7 +27,7 @@
           "effects": [
             {
               "type": "minecraft:run_function",
-              "function": "cryptid:boss/enchantexplosion/killexplodeorb"
+              "function": "cryptid:boss/action/enchantexplosion/kill"
             },
             {
               "type": "minecraft:explode",

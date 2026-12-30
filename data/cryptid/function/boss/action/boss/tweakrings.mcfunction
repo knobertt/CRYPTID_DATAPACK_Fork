@@ -1,4 +1,4 @@
-execute if entity @s[tag=!phase.b] run function cryptid:boss/spawn/spawnshockwave1
+execute if entity @s[tag=!phase.b] run function cryptid:boss/action/boss/attacks/spawnshockwave1
 execute if entity @s[tag=phase.b] run function cryptid:boss/spawn/spawnshockwave2
 
 

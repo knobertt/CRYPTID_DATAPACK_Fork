@@ -12,7 +12,7 @@ execute rotated as @s[tag=!cryptid,tag=!bosscryptid] facing entity @p[tag=shooti
 playsound minecraft:entity.player.hurt ambient @a ~ ~ ~ 1 0.7
 
 #too much kb lol
-#execute rotated as @s[tag=!cryptid,tag=!bosscryptid] at @s anchored eyes facing entity @p[tag=shootingun] feet rotated ~ 0 positioned ^ ^0.1 ^0.3 run function cryptid:boss/enchantexplosion/spawngeneralkb
+#execute rotated as @s[tag=!cryptid,tag=!bosscryptid] at @s anchored eyes facing entity @p[tag=shootingun] feet rotated ~ 0 positioned ^ ^0.1 ^0.3 run function cryptid:boss/action/enchantexplosion/spawngeneralkb
 
 execute if entity @s[tag=cryptid.athameproj,type=item_display] at @s run function cryptid:rituals/athame/projnuke
 
