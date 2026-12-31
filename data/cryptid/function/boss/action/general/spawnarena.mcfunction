@@ -10,4 +10,4 @@ setblock ~1 ~3 ~ redstone_block
 fill ~4 ~4 ~4 ~-4 ~-4 ~-4 air replace redstone_block
 fill ~4 ~4 ~4 ~-4 ~-4 ~-4 air replace structure_block
 
-execute positioned ~ ~10 ~ run function cryptid:boss/spawn/spawnboss
+execute positioned ~ ~10 ~ run function cryptid:boss/action/general/spawnboss
