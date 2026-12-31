@@ -6,8 +6,7 @@ execute as @s[tag=!init] positioned as @s run tag @s add init
 
 ##kill at end
 
-execute if score @s cryptid.timer matches ..-1000 run function cryptid:boss/action/pillar/kill
-
+execute if score @s cryptid.timer matches ..-1000 run function cryptid:boss/attacks/pillar/kill
 
 ##check for blocks
 
@@ -41,8 +40,8 @@ execute if score @s cryptid.random matches 2..5 run tag @s add playerwalk
 
 ##damage
 execute if score .global cryptid.pillartimer matches 5..35 as @a[distance=0..3.2] run damage @s 4 explosion by @e[sort=nearest,limit=1,tag=boss.pillar]
-execute if score .global cryptid.pillartimer matches 5..35 as @a[distance=0..3.2] at @s anchored eyes facing entity @e[sort=nearest,limit=1,tag=boss.pillar] feet rotated ~ 0 positioned ^ ^-0.03 ^0.6 run function cryptid:boss/action/enchantexplosion/spawngeneralkb
-execute if score .global cryptid.pillartimer matches 5..35 as @a[distance=0..3.2] run function cryptid:boss/action/general/truedamage {damage:3}
+execute if score .global cryptid.pillartimer matches 5..35 as @a[distance=0..3.2] at @s anchored eyes facing entity @e[sort=nearest,limit=1,tag=boss.pillar] feet rotated ~ 0 positioned ^ ^-0.03 ^0.6 run function cryptid:boss/enchantexplosion/spawngeneralkb
+execute if score .global cryptid.pillartimer matches 5..35 as @a[distance=0..3.2] run function cryptid:boss/general/truedamage {damage:3}
 
 execute if score .global cryptid.pillartimer matches 5..35 as @a[distance=0..3.2] at @s run playsound minecraft:cryptid.chomper.bite ambient @a ~ ~ ~ 10 0.1
 
@@ -61,6 +60,6 @@ execute positioned as @s anchored feet if score .global cryptid.pillartimer matc
 
 
 ###switch
-execute if entity @s[tag=randomwalk] if score .global cryptid.pillartimer matches 1 run function cryptid:boss/action/pillar/switch
-execute if entity @s[tag=playerwalk] if score .global cryptid.pillartimer matches 1 run function cryptid:boss/action/pillar/playerswitch
+execute if entity @s[tag=randomwalk] if score .global cryptid.pillartimer matches 1 run function cryptid:boss/attacks/pillar/switch
+execute if entity @s[tag=playerwalk] if score .global cryptid.pillartimer matches 1 run function cryptid:boss/attacks/pillar/playerswitch
 

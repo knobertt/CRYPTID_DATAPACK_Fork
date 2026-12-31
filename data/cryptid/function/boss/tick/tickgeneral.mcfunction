@@ -34,4 +34,4 @@ execute if entity @s[tag=boss.superskull] at @s run function cryptid:boss/tick/t
 
 ##clear drops
 
-execute as @s[tag=!bossinit] at @s run function cryptid:boss/action/general/bossinit
+execute as @s[tag=!bossinit] at @s run function cryptid:boss/general/bossinit

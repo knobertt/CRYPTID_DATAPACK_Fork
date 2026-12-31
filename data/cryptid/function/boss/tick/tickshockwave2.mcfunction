@@ -26,17 +26,17 @@ execute if score @s cryptid.timer matches -130..-100 as @a[distance=0..45] run t
 
 ## pull
 execute if score @s cryptid.timer matches -45 as @e[distance=0..40,tag=!bosscryptid] run effect give @s levitation 1 2 true
-execute if score @s cryptid.timer matches -85..-68 as @a[distance=11..30] at @s anchored eyes facing entity @e[sort=nearest,limit=1,tag=boss.shockwave2] feet rotated ~ 0 positioned ^ ^-0.03 ^-1 run function cryptid:boss/action/enchantexplosion/spawngeneralkb
-execute if score @s cryptid.timer matches -90..-68 as @a[distance=0..11] at @s anchored eyes facing entity @e[sort=nearest,limit=1,tag=boss.shockwave2] feet rotated ~ 0 positioned ^ ^-0.04 ^-1.1 run function cryptid:boss/action/enchantexplosion/spawngeneralkb
+execute if score @s cryptid.timer matches -85..-68 as @a[distance=11..30] at @s anchored eyes facing entity @e[sort=nearest,limit=1,tag=boss.shockwave2] feet rotated ~ 0 positioned ^ ^-0.03 ^-1 run function cryptid:boss/enchantexplosion/spawngeneralkb
+execute if score @s cryptid.timer matches -90..-68 as @a[distance=0..11] at @s anchored eyes facing entity @e[sort=nearest,limit=1,tag=boss.shockwave2] feet rotated ~ 0 positioned ^ ^-0.04 ^-1.1 run function cryptid:boss/enchantexplosion/spawngeneralkb
 
 
 ##half launch
-execute if score @s cryptid.timer matches -95..-90 as @a[distance=6..30] at @s anchored eyes facing entity @e[sort=nearest,limit=1,tag=boss.shockwave2] feet rotated ~ 0 positioned ^ ^-0.05 ^0.9 run function cryptid:boss/action/enchantexplosion/spawngeneralkb
-#execute if score @s cryptid.timer matches -93 as @a[distance=0..30] at @s anchored eyes facing entity @e[sort=nearest,limit=1,tag=boss.shockwave2] feet rotated ~ 0 positioned ^ ^-0.01 ^ run function cryptid:boss/action/enchantexplosion/spawngeneralkb
+execute if score @s cryptid.timer matches -95..-90 as @a[distance=6..30] at @s anchored eyes facing entity @e[sort=nearest,limit=1,tag=boss.shockwave2] feet rotated ~ 0 positioned ^ ^-0.05 ^0.9 run function cryptid:boss/enchantexplosion/spawngeneralkb
+#execute if score @s cryptid.timer matches -93 as @a[distance=0..30] at @s anchored eyes facing entity @e[sort=nearest,limit=1,tag=boss.shockwave2] feet rotated ~ 0 positioned ^ ^-0.01 ^ run function cryptid:boss/enchantexplosion/spawngeneralkb
 
 # up and out launch
-execute if score @s cryptid.timer matches -91 as @a[distance=0..5] at @s anchored eyes facing entity @e[sort=nearest,limit=1,tag=boss.shockwave2] feet rotated ~ 0 positioned ^ ^-0.1 ^ run function cryptid:boss/action/enchantexplosion/spawngeneralkb
-execute if score @s cryptid.timer matches -95..-93 as @a[distance=0..30] at @s anchored eyes facing entity @e[sort=nearest,limit=1,tag=boss.shockwave2] feet rotated ~ 0 positioned ^ ^-0.07 ^0.95 run function cryptid:boss/action/enchantexplosion/spawngeneralkb
+execute if score @s cryptid.timer matches -91 as @a[distance=0..5] at @s anchored eyes facing entity @e[sort=nearest,limit=1,tag=boss.shockwave2] feet rotated ~ 0 positioned ^ ^-0.1 ^ run function cryptid:boss/enchantexplosion/spawngeneralkb
+execute if score @s cryptid.timer matches -95..-93 as @a[distance=0..30] at @s anchored eyes facing entity @e[sort=nearest,limit=1,tag=boss.shockwave2] feet rotated ~ 0 positioned ^ ^-0.07 ^0.95 run function cryptid:boss/enchantexplosion/spawngeneralkb
 
 
 

@@ -41,12 +41,12 @@ execute if score @s cryptid.boss.musictime matches 5590.. run scoreboard players
 ##phase A attacks
 
 ###action scores
-execute if score @s boss.circlesword matches 1.. run function cryptid:boss/action/boss/attacks/circleswordstep
+execute if score @s boss.circlesword matches 1.. run function cryptid:boss/attacks/circleswordstep
 execute if score @s boss.circlesword matches 1.. run stopsound @a * minecraft:cryptid.sword.spawn
 execute if score @s boss.circlesword matches 1.. run stopsound @a * minecraft:cryptid.sword.hit
 
 ###action scores2
-execute if score @s boss.orbspawner matches 1.. run function cryptid:boss/action/boss/attacks/orb/orbsstep
+execute if score @s boss.orbspawner matches 1.. run function cryptid:boss/attacks/orb/orbsstep
 
 
 ##reset

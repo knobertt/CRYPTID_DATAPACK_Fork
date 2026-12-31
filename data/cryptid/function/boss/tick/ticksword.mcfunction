@@ -41,14 +41,14 @@ execute positioned as @s rotated as @s run tp @s[tag=!stuck, scores={cryptid.tim
 
 
 ##explosion math
-execute if entity @p[distance=0..1.2] at @s run function cryptid:boss/action/sword/explode
-execute if score @s cryptid.timer matches ..-200 run function cryptid:boss/action/sword/explode
+execute if entity @p[distance=0..1.2] at @s run function cryptid:boss/attacks/sword/explode
+execute if score @s cryptid.timer matches ..-200 run function cryptid:boss/attacks/sword/explode
 
-execute if entity @s[tag=!stuck] unless block ^ ^1 ^4 air unless block ^ ^1 ^4 #minecraft:slabs run function cryptid:boss/action/sword/delay
-execute if entity @s[tag=!stuck] unless block ^ ^1 ^2 air unless block ^ ^1 ^2 #minecraft:slabs run function cryptid:boss/action/sword/delay
-execute if entity @s[tag=!stuck] unless block ^ ^1 ^1 air unless block ^ ^1 ^1 #minecraft:slabs run function cryptid:boss/action/sword/delay
-execute if entity @s[tag=!stuck] unless block ^ ^1 ^0.5 air unless block ^ ^1 ^0.5 #minecraft:slabs run function cryptid:boss/action/sword/delay
+execute if entity @s[tag=!stuck] unless block ^ ^1 ^4 air unless block ^ ^1 ^4 #minecraft:slabs run function cryptid:boss/attacks/sword/delay
+execute if entity @s[tag=!stuck] unless block ^ ^1 ^2 air unless block ^ ^1 ^2 #minecraft:slabs run function cryptid:boss/attacks/sword/delay
+execute if entity @s[tag=!stuck] unless block ^ ^1 ^1 air unless block ^ ^1 ^1 #minecraft:slabs run function cryptid:boss/attacks/sword/delay
+execute if entity @s[tag=!stuck] unless block ^ ^1 ^0.5 air unless block ^ ^1 ^0.5 #minecraft:slabs run function cryptid:boss/attacks/sword/delay
 
 
-execute if score @s[tag=stuck] cryptid.timer matches 0 run function cryptid:boss/action/sword/explode
+execute if score @s[tag=stuck] cryptid.timer matches 0 run function cryptid:boss/attacks/sword/explode
 

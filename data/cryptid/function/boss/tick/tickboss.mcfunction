@@ -2,12 +2,12 @@ scoreboard players set @s[tag=!active] cryptid.bosstime 0
 
 
 ##init
-execute if entity @p[distance=0..10] if entity @s[tag=!active] run function cryptid:boss/action/boss/init
+execute if entity @p[distance=0..10] if entity @s[tag=!active] run function cryptid:boss/general/init
 
 
 
 ##tick active
-execute as @s[tag=active] run function cryptid:boss/action/boss/active
+execute as @s[tag=active] run function cryptid:boss/general/active
 execute as @s[tag=!active] run kill @e[tag=bosscryptid, tag=!boss.ring, tag=!boss.core1, tag=!boss.core2, tag=!boss.core3]
 
 
@@ -41,7 +41,7 @@ bossbar set minecraft:cryptid.root players @a[tag=boss.fight.1]
 ##update
 
 
-execute unless entity @e[tag=boss.core3, type=zombie, sort=nearest, limit=1] run function cryptid:boss/action/boss/die
+execute unless entity @e[tag=boss.core3, type=zombie, sort=nearest, limit=1] run function cryptid:boss/general/die
 
 execute store result score @s[tag=boss.core2] cryptid.boss.hp run data get entity @e[tag=boss.core3, type=zombie, sort=nearest, limit=1] Health 1.0
 execute store result bossbar cryptid.root value run scoreboard players get @s cryptid.boss.hp
