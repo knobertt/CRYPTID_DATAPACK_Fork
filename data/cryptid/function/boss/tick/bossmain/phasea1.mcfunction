@@ -1,6 +1,6 @@
 
 ##spawn skulls if distance campers!!!
-execute if entity @a[distance=38..60] if score @s cryptid.boss.10 matches 20 run execute positioned ~ ~20 ~ facing entity @e[sort=random, limit=1] eyes positioned ^ ^ ^5 run function cryptid:boss/attacks/skull/spawnseekerskull
+execute if entity @a[distance=38..60] if score @s cryptid.boss.10 matches 20 run execute positioned ~ ~20 ~ facing entity @e[sort=random, limit=1] eyes positioned ^ ^ ^5 run function cryptid:boss/attacks/seekerskull/spawnseekerskull
 
 
 

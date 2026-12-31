@@ -7,5 +7,3 @@ execute positioned ^ ^110 ^7 run tag @e[type=zombie, tag=boss.sword, sort=neares
 
 
 scoreboard players remove @s boss.circlesword 1
-
-say uhhS

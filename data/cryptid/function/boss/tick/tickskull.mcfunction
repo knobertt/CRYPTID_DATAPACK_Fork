@@ -17,12 +17,12 @@ execute positioned as @s[scores={cryptid.random=4}] anchored eyes facing entity 
 
 
 
-execute if score @s cryptid.timer matches ..-600 run function cryptid:boss/attacks/skull/explode
-execute if entity @p[distance=0..2] run function cryptid:boss/attacks/skull/explode
+execute if score @s cryptid.timer matches ..-600 run function cryptid:boss/attacks/seekerskull/explode
+execute if entity @p[distance=0..2] run function cryptid:boss/attacks/seekerskull/explode
 
 # destroy skull if hurt or in block
-execute unless block ~ ~ ~ #cryptid:nonsolid run function cryptid:boss/attacks/skull/explode
-execute if entity @s[nbt={HurtTime:1s}] run function cryptid:boss/attacks/skull/explode
+execute unless block ~ ~ ~ #cryptid:nonsolid run function cryptid:boss/attacks/seekerskull/explode
+execute if entity @s[nbt={HurtTime:1s}] run function cryptid:boss/attacks/seekerskull/explode
 
 
 ##sound

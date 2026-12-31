@@ -10,15 +10,15 @@ summon zombie ~ ~1 ~ {Invulnerable:1b,Tags:["bosscryptid","boss.ring","killignor
 effect give @e[type=zombie, tag=boss.ring] invisibility infinite 1 true
 
 #####################spawn cores
-
+#y= 70
 summon armor_stand ~ ~ ~ {Invulnerable:1b,Tags:["bosscryptid","boss.core1","killignore"],NoGravity:1b,Silent:1b,Invisible:1b,NoBasePlate:1b,DisabledSlots:4144959,ArmorItems:[{},{},{},{id:potion,components:{"minecraft:custom_model_data":1393},count:1}],ArmorDropChances:[0f,0f,0f,0f]}
 
 
 
-##summon ccore entity that ticks from
+##summon ccore entity that ticks from y = 69
 summon zombie ~ ~-1 ~ {Invulnerable:1b,Tags:["bosscryptid","boss.core2","killignore"],PersistenceRequired:1b, NoAI:1b,NoGravity:1b,Silent:1b,Invisible:1b,NoBasePlate:1b,DisabledSlots:4144959,ArmorItems:[{},{},{},{id:potion,components:{"minecraft:custom_model_data":1394},count:1}],ArmorDropChances:[0f,0f,0f,0f]}
 
-##summon health entityi
+##summon health entityi y= 58
 summon zombie ~ ~-12 ~ {Silent:1b, NoAI:1b,Tags:["bosscryptid","boss.core3","killignore"],PersistenceRequired:1b, NoAI:1b,NoGravity:1b,ShowArms:1b,Invisible:1b,NoBasePlate:1b,DisabledSlots:4144959,ArmorItems:[{},{},{},{id:potion,components:{"minecraft:custom_model_data":1335},count:1}],ArmorDropChances:[0f,0f,0f,0f]}
 
 
